@@ -1,4 +1,4 @@
-# Estudios de vivienda: España — Aptología (1780 estudios)
+# Estudios de vivienda: España — Aptología (1782 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -1483,6 +1483,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Jaén (España) vs Oliveira do Bairro (Portugal): Oliveira do Bairro (Portugal) es 1,5 veces más cara en dólares (diciembre de 2026)](comparar-venta-jaen-es-vs-oliveira-do-bairro-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-jaen-es-vs-oliveira-do-bairro-pt>
 - [Venta en Jaén (España) vs Pau (Francia): Jaén (España) es 1,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-jaen-es-vs-pau-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-jaen-es-vs-pau-fr>
 - [Venta en Jaén (España) vs Rosario (Argentina): Jaén (España) es 2,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-jaen-es-vs-rosario-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-jaen-es-vs-rosario-ar>
+- [Venta en Jaén (España) vs Sète (Francia): Sète (Francia) es 1,3 veces más cara en dólares (diciembre de 2026)](comparar-venta-jaen-es-vs-sete-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-jaen-es-vs-sete-fr>
 - [Venta en Jerez de la Frontera (España): con terraza el m² cuesta 11,4 % más (diciembre de 2026)](prima-terraza-venta-jerez-de-la-frontera-espana.md) — estudio: <https://www.aptologia.com/estudios/prima-terraza-venta-jerez-de-la-frontera-espana>
 - [Venta en La Estación, Badajoz (España): precio mediano 155.000 € y 1.505 € por m² (diciembre de 2026)](indice-precios-venta-la-estacion-badajoz-espana.md) — estudio: <https://www.aptologia.com/estudios/indice-precios-venta-la-estacion-badajoz-espana>
 - [Venta en La Lastra, León (España): precio mediano 317.000 € y 2.737 € por m² (diciembre de 2026)](indice-precios-venta-la-lastra-leon-espana.md) — estudio: <https://www.aptologia.com/estudios/indice-precios-venta-la-lastra-leon-espana>
@@ -1654,6 +1655,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Palencia (España) vs Pilar (Argentina): Pilar (Argentina) es 1,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-palencia-es-vs-pilar-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-palencia-es-vs-pilar-ar>
 - [Venta en Palencia (España) vs Rancagua (Chile): Palencia (España) es 1,7 veces más cara en dólares (diciembre de 2026)](comparar-venta-palencia-es-vs-rancagua-cl.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-palencia-es-vs-rancagua-cl>
 - [Venta en Palencia (España) vs Reims (Francia): Reims (Francia) es 1,0 veces más cara en dólares (diciembre de 2026)](comparar-venta-palencia-es-vs-reims-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-palencia-es-vs-reims-fr>
+- [Venta en Palencia (España) vs Rio de Janeiro (Brasil): Rio de Janeiro (Brasil) es 1,3 veces más cara en dólares (diciembre de 2026)](comparar-venta-palencia-es-vs-rio-de-janeiro-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-palencia-es-vs-rio-de-janeiro-br>
 - [Venta en Palencia (España) vs Santa Rosa (Brasil): Palencia (España) es 3,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-palencia-es-vs-santa-rosa-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-palencia-es-vs-santa-rosa-br>
 - [Venta en Palencia (España) vs Santos (Brasil): Palencia (España) es 1,6 veces más cara en dólares (diciembre de 2026)](comparar-venta-palencia-es-vs-santos-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-palencia-es-vs-santos-br>
 - [Venta en Palencia (España) vs São Bernardo do Campo (Brasil): Palencia (España) es 1,7 veces más cara en dólares (diciembre de 2026)](comparar-venta-palencia-es-vs-sao-bernardo-do-campo-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-palencia-es-vs-sao-bernardo-do-campo-br>
