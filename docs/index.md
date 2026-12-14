@@ -1,4 +1,4 @@
-# Estudios de vivienda: España — Aptología (1859 estudios)
+# Estudios de vivienda: España — Aptología (1861 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -1242,6 +1242,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Badajoz (España) vs Hyères (Francia): Hyères (Francia) es 1,5 veces más cara en dólares (diciembre de 2026)](comparar-venta-badajoz-es-vs-hyeres-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-badajoz-es-vs-hyeres-fr>
 - [Venta en Badajoz (España) vs Kamloops (Canadá): Kamloops (Canadá) es 1,8 veces más cara en dólares (diciembre de 2026)](comparar-venta-badajoz-es-vs-kamloops-ca.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-badajoz-es-vs-kamloops-ca>
 - [Venta en Badajoz (España) vs La Plata (Argentina): Badajoz (España) es 2,6 veces más cara en dólares (diciembre de 2026)](comparar-venta-badajoz-es-vs-la-plata-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-badajoz-es-vs-la-plata-ar>
+- [Venta en Badajoz (España) vs Lagoa (Algarve) (Portugal): Lagoa (Algarve) (Portugal) es 2,8 veces más cara en dólares (diciembre de 2026)](comparar-venta-badajoz-es-vs-lagoa-algarve-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-badajoz-es-vs-lagoa-algarve-pt>
 - [Venta en Badajoz (España) vs Lleida (España): Badajoz (España) es 1,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-badajoz-vs-lleida.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-badajoz-vs-lleida>
 - [Venta en Badajoz (España) vs Maple Ridge (Canadá): Maple Ridge (Canadá) es 3,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-badajoz-es-vs-maple-ridge-ca.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-badajoz-es-vs-maple-ridge-ca>
 - [Venta en Badajoz (España) vs Paulínia (Brasil): Badajoz (España) es 1,7 veces más cara en dólares (diciembre de 2026)](comparar-venta-badajoz-es-vs-paulinia-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-badajoz-es-vs-paulinia-br>
@@ -1663,6 +1664,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Murcia (España) vs Nazaré (Portugal): Nazaré (Portugal) es 1,7 veces más cara en dólares (diciembre de 2026)](comparar-venta-murcia-es-vs-nazare-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-murcia-es-vs-nazare-pt>
 - [Venta en Murcia (España) vs Praia Grande (Brasil): Murcia (España) es 3,5 veces más cara en dólares (diciembre de 2026)](comparar-venta-murcia-es-vs-praia-grande-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-murcia-es-vs-praia-grande-br>
 - [Venta en Murcia (España) vs Punilla (Argentina): Murcia (España) es 2,8 veces más cara en dólares (diciembre de 2026)](comparar-venta-murcia-es-vs-punilla-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-murcia-es-vs-punilla-ar>
+- [Venta en Murcia (España) vs Rancagua (Chile): Murcia (España) es 2,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-murcia-es-vs-rancagua-cl.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-murcia-es-vs-rancagua-cl>
 - [Venta en Murcia (España) vs Rio Maior (Portugal): Rio Maior (Portugal) es 1,6 veces más cara en dólares (diciembre de 2026)](comparar-venta-murcia-es-vs-rio-maior-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-murcia-es-vs-rio-maior-pt>
 - [Venta en Murcia (España) vs Saint-Maur-des-Fossés (Francia): Saint-Maur-des-Fossés (Francia) es 2,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-murcia-es-vs-saint-maur-des-fosses-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-murcia-es-vs-saint-maur-des-fosses-fr>
 - [Venta en Murcia (España) vs San Isidro (Argentina): Murcia (España) es 1,0 veces más cara en dólares (diciembre de 2026)](comparar-venta-murcia-es-vs-san-isidro-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-murcia-es-vs-san-isidro-ar>
