@@ -1,4 +1,4 @@
-# Estudios de vivienda: España — Aptología (1820 estudios)
+# Estudios de vivienda: España — Aptología (1821 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -1297,6 +1297,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Bilbao (España) vs Tigre (Argentina): Bilbao (España) es 1,2 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-espana-7ffe21.readthedocs.io/es/latest/comparar-venta-bilbao-es-vs-tigre-ar) — estudio: <https://www.aptologia.com/estudios/comparar-venta-bilbao-es-vs-tigre-ar>
 - [Venta en Bilbao (España) vs Tondela (Portugal): Bilbao (España) es 1,8 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-espana-7ffe21.readthedocs.io/es/latest/comparar-venta-bilbao-es-vs-tondela-pt) — estudio: <https://www.aptologia.com/estudios/comparar-venta-bilbao-es-vs-tondela-pt>
 - [Venta en Bilbao (España) vs Vila Franca de Xira (Portugal): Vila Franca de Xira (Portugal) es 1,1 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-espana-7ffe21.readthedocs.io/es/latest/comparar-venta-bilbao-es-vs-vila-franca-de-xira-pt) — estudio: <https://www.aptologia.com/estudios/comparar-venta-bilbao-es-vs-vila-franca-de-xira-pt>
+- [Venta en Bilbao (España) vs Villa Alemana (Chile): Bilbao (España) es 3,2 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-espana-7ffe21.readthedocs.io/es/latest/comparar-venta-bilbao-es-vs-villa-alemana-cl) — estudio: <https://www.aptologia.com/estudios/comparar-venta-bilbao-es-vs-villa-alemana-cl>
 - [Venta en Bilbao (España) vs Viseu (Portugal): Viseu (Portugal) es 1,0 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-espana-7ffe21.readthedocs.io/es/latest/comparar-venta-bilbao-es-vs-viseu-pt) — estudio: <https://www.aptologia.com/estudios/comparar-venta-bilbao-es-vs-viseu-pt>
 - [Venta en Burgos (España) vs Callao (Perú): Burgos (España) es 2,2 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-espana-7ffe21.readthedocs.io/es/latest/comparar-venta-burgos-es-vs-callao-pe) — estudio: <https://www.aptologia.com/estudios/comparar-venta-burgos-es-vs-callao-pe>
 - [Venta en Burgos (España) vs Chilliwack (Canadá): Chilliwack (Canadá) es 2,2 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-espana-7ffe21.readthedocs.io/es/latest/comparar-venta-burgos-es-vs-chilliwack-ca) — estudio: <https://www.aptologia.com/estudios/comparar-venta-burgos-es-vs-chilliwack-ca>
