@@ -1,4 +1,4 @@
-# Estudios de vivienda: España — Aptología (1940 estudios)
+# Estudios de vivienda: España — Aptología (1941 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -1567,6 +1567,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Huelva (España) por número de habitaciones: de 158.900 € (2 habitaciones) a 250.000 € (4 o más habitaciones) (diciembre de 2026)](https://aptologia-aptologia-docs-espana-7ffe21.readthedocs.io/es/latest/precio-por-habitaciones-venta-huelva-espana) — estudio: <https://www.aptologia.com/estudios/precio-por-habitaciones-venta-huelva-espana>
 - [Venta en Huelva (España): precio mediano 184.950 € y 1.937 € por m² (diciembre de 2026)](https://aptologia-aptologia-docs-espana-7ffe21.readthedocs.io/es/latest/indice-precios-venta-huelva-espana) — estudio: <https://www.aptologia.com/estudios/indice-precios-venta-huelva-espana>
 - [Venta en Jaén (España) por tamaño: el m² cuesta 1.611 € en 70 a 99 m² y 1.161 € en 150 m² o más (diciembre de 2026)](https://aptologia-aptologia-docs-espana-7ffe21.readthedocs.io/es/latest/precio-por-tamano-venta-jaen-espana) — estudio: <https://www.aptologia.com/estudios/precio-por-tamano-venta-jaen-espana>
+- [Venta en Jaén (España) vs Junín (Argentina): Jaén (España) es 2,0 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-espana-7ffe21.readthedocs.io/es/latest/comparar-venta-jaen-es-vs-junin-ar) — estudio: <https://www.aptologia.com/estudios/comparar-venta-jaen-es-vs-junin-ar>
 - [Venta en Jaén (España) vs La Paz (Bolivia): Jaén (España) es 1,2 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-espana-7ffe21.readthedocs.io/es/latest/comparar-venta-jaen-es-vs-la-paz-bo) — estudio: <https://www.aptologia.com/estudios/comparar-venta-jaen-es-vs-la-paz-bo>
 - [Venta en Jaén (España) vs La Roche-sur-Yon (Francia): La Roche-sur-Yon (Francia) es 1,1 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-espana-7ffe21.readthedocs.io/es/latest/comparar-venta-jaen-es-vs-la-roche-sur-yon-fr) — estudio: <https://www.aptologia.com/estudios/comparar-venta-jaen-es-vs-la-roche-sur-yon-fr>
 - [Venta en Jaén (España) vs Le Havre (Francia): Jaén (España) es 1,1 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-espana-7ffe21.readthedocs.io/es/latest/comparar-venta-jaen-es-vs-le-havre-fr) — estudio: <https://www.aptologia.com/estudios/comparar-venta-jaen-es-vs-le-havre-fr>
